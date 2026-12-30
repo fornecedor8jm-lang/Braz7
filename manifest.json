@@ -1,0 +1,43 @@
+{
+  "id": "org.brazuca2027.catalogo",
+  "version": "1.0.2",
+  "name": "O Brazuca 2027",
+  "description": "Filmes e séries brasileiros legais em pt-BR: clássicos em domínio público (até 1955) e obras de licença aberta, direto do Internet Archive e do Wikimedia Commons.",
+  "logo": "https://archive.org/services/img/limite_1931",
+  "background": "https://archive.org/services/img/limite_1931",
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "brazuca:"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "brazuca-classicos",
+      "name": "O Brazuca 2027 — Clássicos Brasileiros"
+    },
+    {
+      "type": "movie",
+      "id": "brazuca-documentarios",
+      "name": "O Brazuca 2027 — Documentários e Curtas"
+    },
+    {
+      "type": "series",
+      "id": "brazuca-series",
+      "name": "O Brazuca 2027 — Séries e Coleções"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false,
+    "configurationRequired": false,
+    "adult": false,
+    "p2p": false
+  }
+}
