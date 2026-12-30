@@ -1,0 +1,18 @@
+{
+  "name": "o-brazuca-2027",
+  "version": "1.0.1",
+  "description": "Addon Stremio catálogo pt-BR legal: clássicos brasileiros em domínio público e licença aberta",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

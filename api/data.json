@@ -1,0 +1,1693 @@
+{
+ "generated": "2026-12-30",
+ "items": [
+  {
+   "id": "brazuca:exemplo-regenerador-jose-medina-bra-1919",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Exemplo Regenerador",
+   "year": 1919,
+   "director": "José Medina",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Um dos mais antigos filmes de ficção do Brasil: curta mudo sobre um homem que se regenera do vício do jogo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/exemplo-regenerador-jose-medina-bra-1919",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/exemplo-regenerador-jose-medina-bra-1919/Exemplo%20regenerador%20%28Jos%C3%A9%20Medina%2C%20BRA%2C%201919%29.mp4",
+     "label": "Exemplo Regenerador (1919) · MP4 · 25 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1923-a-cancao-da-primavera_202409",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "A Canção da Primavera",
+   "year": 1923,
+   "director": "Igino Bonfioli",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Clássico do cinema mineiro mudo, filmado em Belo Horizonte. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1923-a-cancao-da-primavera_202409",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1923-a-cancao-da-primavera_202409/1923%20-%20A%20can%C3%A7%C3%A3o%20da%20primavera.mp4",
+     "label": "A Canção da Primavera (1923) · MP4 · 1878 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:segredo-do-corcunda-o-alberto-traversa-bra-1924",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Segredo do Corcunda",
+   "year": 1924,
+   "director": "Alberto Traversa",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama mudo brasileiro dos anos 1920. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/segredo-do-corcunda-o-alberto-traversa-bra-1924",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/segredo-do-corcunda-o-alberto-traversa-bra-1924/Segredo%20do%20corcunda%2C%20O%20%28Alberto%20Traversa%2C%20BRA%2C%201924%29.mp4",
+     "label": "O Segredo do Corcunda (1924) · MP4 · 284 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:tesouro-perdido-humberto-mauro-bra-1927",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Tesouro Perdido",
+   "year": 1927,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Primeiro longa de Humberto Mauro, marco do ciclo de Cataguases. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/tesouro-perdido-humberto-mauro-bra-1927",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/tesouro-perdido-humberto-mauro-bra-1927/Tesouro%20perdido%20%28Humberto%20Mauro%2C%20BRA%2C%201927%29.mp4",
+     "label": "O Tesouro Perdido (1927) · MP4 · 345 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1928-a-brasa-dormida_202603",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Braza Dormida",
+   "year": 1928,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama mudo de Humberto Mauro no ciclo de Cataguases. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1928-a-brasa-dormida_202603",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1928-a-brasa-dormida_202603/1928%20-%20A%20Brasa%20Dormida.mp4",
+     "label": "Braza Dormida (1928) · MP4 · 447 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:acabaram-se-os-otarios-fragmento",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Acabaram-se os Otários (fragmento)",
+   "year": 1929,
+   "director": "Luiz de Barros",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Fragmento sobrevivente da comédia muda com Genésio Arruda. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/acabaram-se-os-otarios-fragmento",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/acabaram-se-os-otarios-fragmento/Acabaram-se%20os%20Ot%C3%A1rios%20fragmento.mp4",
+     "label": "Acabaram-se os Otários (fragmento) (1929) · MP4 · 224 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1929-fragmentos-da-vida",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Fragmentos da Vida",
+   "year": 1929,
+   "director": "José Medina",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama mudo paulista de José Medina. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1929-fragmentos-da-vida",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1929-fragmentos-da-vida/1929%20-%20Fragmentos%20da%20Vida.mp4",
+     "label": "Fragmentos da Vida (1929) · MP4 · 600 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:sangue-mineiro-humberto-mauro-1929",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Sangue Mineiro",
+   "year": 1929,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Melodrama mudo de Humberto Mauro, com Carmen Santos. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/sangue-mineiro-humberto-mauro-1929",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/sangue-mineiro-humberto-mauro-1929/Sangue%20mineiro%20%28Humberto%20Mauro%2C%201929%29.mp4",
+     "label": "Sangue Mineiro (1929) · MP4 · 379 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:labios-sem-beijos_1930",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Lábios sem Beijos",
+   "year": 1930,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama de Humberto Mauro com Carmen Santos. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/labios-sem-beijos_1930",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/labios-sem-beijos_1930/labios-sem-beijos_1930.ia.mp4",
+     "label": "Lábios sem Beijos (1930) · MP4 · 1457 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:coisas-nossas-wallace-downey-1931-trilha-sonora-720-p-hd",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Coisas Nossas",
+   "year": 1931,
+   "director": "Wallace Downey",
+   "genres": [
+    "Musical"
+   ],
+   "description": "Primeiro filme sonoro brasileiro de sucesso, revista musical. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/coisas-nossas-wallace-downey-1931-trilha-sonora-720-p-hd",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/coisas-nossas-wallace-downey-1931-trilha-sonora-720-p-hd/Coisas%20Nossas%20%28Wallace%20Downey_%201931%29%20-%20Trilha%20Sonora%28720P_HD%29.ia.mp4",
+     "label": "Coisas Nossas (1931) · MP4 · 249 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:limite_1931",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Limite",
+   "year": 1931,
+   "director": "Mário Peixoto",
+   "genres": [
+    "Experimental"
+   ],
+   "description": "Considerado o maior filme brasileiro de todos os tempos: três pessoas num barco, em linguagem experimental. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/limite_1931",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/limite_1931/Limite.1931.RERIP.1080p.BluRay.FLAC2.0.x264-nosferato.mp4",
+     "label": "Limite (1931) · MP4 · 653 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:GangaBrutaHumbertoMauro1933Drama",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Ganga Bruta",
+   "year": 1933,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Obra-prima do início do cinema falado brasileiro, da Cinédia. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/GangaBrutaHumbertoMauro1933Drama",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/GangaBrutaHumbertoMauro1933Drama/Ganga%20Bruta%20%28Humberto%20Mauro%2C%201933%2C%20Drama%29.mp4",
+     "label": "Ganga Bruta (1933) · MP4 · 220 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1936-alo-alo-carnaval",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Alô, Alô, Carnaval!",
+   "year": 1936,
+   "director": "Adhemar Gonzaga",
+   "genres": [
+    "Musical"
+   ],
+   "description": "Revista musical carnavalesca com Carmen Miranda. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1936-alo-alo-carnaval",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1936-alo-alo-carnaval/1936%20-%20Al%C3%B4%20Al%C3%B4%20Carnaval.ia.mp4",
+     "label": "Alô, Alô, Carnaval! (1936) · MP4 · 452 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:bonequinha-de-seda-1936",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Bonequinha de Seda",
+   "year": 1936,
+   "director": "Oduvaldo Vianna",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia musical da Cinédia com Gilda de Abreu. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/bonequinha-de-seda-1936",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/bonequinha-de-seda-1936/%D0%92%D0%B8%D0%B4%D0%B5%D0%BE_Bonequinha_de_Seda_%281936%29___OK.RU_3.ia.mp4",
+     "label": "Bonequinha de Seda (1936) · MP4 · 415 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-grito-da-mocidade-1936-480-p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Grito da Mocidade",
+   "year": 1936,
+   "director": "Raul Roulien",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama brasileiro dos anos 1930. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-grito-da-mocidade-1936-480-p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-grito-da-mocidade-1936-480-p/O%20Grito%20da%20Mocidade%20%281936%29%28480P%29.ia.mp4",
+     "label": "O Grito da Mocidade (1936) · MP4 · 550 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1936-o-jovem-tataravo",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Jovem Tataravô",
+   "year": 1936,
+   "director": "Luiz de Barros",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Procópio Ferreira. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1936-o-jovem-tataravo",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1936-o-jovem-tataravo/1936%20-%20O%20jovem%20tatarav%C3%B4.mp4",
+     "label": "O Jovem Tataravô (1936) · MP4 · 188 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-descobrimento-do-brasil-1937",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Descobrimento do Brasil",
+   "year": 1937,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Reconstituição histórica da chegada de Cabral, com música de Villa-Lobos. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-descobrimento-do-brasil-1937",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-descobrimento-do-brasil-1937/O_Descobrimento_do_Brasil_%281937%29.mp4",
+     "label": "O Descobrimento do Brasil (1937) · MP4 · 357 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1937-o-samba-da-vida",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Samba da Vida",
+   "year": 1937,
+   "director": "Luiz de Barros",
+   "genres": [
+    "Musical"
+   ],
+   "description": "Musical carnavalesco com Jayme Costa. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1937-o-samba-da-vida",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1937-o-samba-da-vida/1937%20-%20O%20samba%20da%20vida.mp4",
+     "label": "O Samba da Vida (1937) · MP4 · 307 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:ArgilaHumbertoMauro1940",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Argila",
+   "year": 1940,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama de Humberto Mauro sobre um escultor e uma mulher da alta sociedade. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/ArgilaHumbertoMauro1940",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/ArgilaHumbertoMauro1940/Argila%20%28Humberto%20Mauro%2C%201940%29.mp4",
+     "label": "Argila (1940) · MP4 · 284 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:BerlimNaBatucadaLuizDeBarros1944",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Berlim na Batucada",
+   "year": 1944,
+   "director": "Luiz de Barros",
+   "genres": [
+    "Musical"
+   ],
+   "description": "Revista musical de guerra com Grande Otelo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/BerlimNaBatucadaLuizDeBarros1944",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/BerlimNaBatucadaLuizDeBarros1944/Berlim%20na%20batucada%20%28Luiz%20de%20Barros%2C%201944%29.mp4",
+     "label": "Berlim na Batucada (1944) · MP4 · 446 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:romance-proibido-1944-360-p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Romance Proibido",
+   "year": 1944,
+   "director": "Adhemar Gonzaga",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama da Cinédia. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/romance-proibido-1944-360-p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/romance-proibido-1944-360-p/Romance%20Proibido%20%281944%29%28360P%29.ia.mp4",
+     "label": "Romance Proibido (1944) · MP4 · 190 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1946-o-ebrio_202502",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Ébrio",
+   "year": 1946,
+   "director": "Gilda de Abreu",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Melodrama de enorme sucesso com Vicente Celestino, dirigido por Gilda de Abreu. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1946-o-ebrio_202502",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1946-o-ebrio_202502/1946%20-%20O%20%C3%89brio.mp4",
+     "label": "O Ébrio (1946) · MP4 · 1603 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1947-luz-dos-meus-olhos",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Luz dos Meus Olhos",
+   "year": 1947,
+   "director": "José Carlos Burle",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama da Atlântida com Celso Guimarães. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1947-luz-dos-meus-olhos",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1947-luz-dos-meus-olhos/1947%20-%20Luz%20dos%20meus%20olhos.ia.mp4",
+     "label": "Luz dos Meus Olhos (1947) · MP4 · 341 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:CarnavalNoFogoWatsonMacedo1949",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Carnaval no Fogo",
+   "year": 1949,
+   "director": "Watson Macedo",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Chanchada clássica com Oscarito e Grande Otelo num hotel no Carnaval. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/CarnavalNoFogoWatsonMacedo1949",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/CarnavalNoFogoWatsonMacedo1949/Carnaval%20no%20fogo%20%28Watson%20Macedo%2C%201949%29.mp4",
+     "label": "Carnaval no Fogo (1949) · MP4 · 462 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:tambem-somos-irmaos-1949",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Também Somos Irmãos",
+   "year": 1949,
+   "director": "José Carlos Burle",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama sobre racismo, com Grande Otelo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/tambem-somos-irmaos-1949",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/tambem-somos-irmaos-1949/Tamb%C3%A9m%20Somos%20Irm%C3%A3os%20%281949_%20Burle%29%20%20-%20Remasterizado%201080p%28720P_HD%29.ia.mp4",
+     "label": "Também Somos Irmãos (1949) · MP4 · 892 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:UmCaulaDoBarulhoRiccardoFreda1949",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Um Caçula do Barulho",
+   "year": 1949,
+   "director": "Riccardo Freda",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Oscarito e Grande Otelo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/UmCaulaDoBarulhoRiccardoFreda1949",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/UmCaulaDoBarulhoRiccardoFreda1949/Um%20ca%C3%A7ula%20do%20barulho%20%28Riccardo%20Freda%2C%201949%29.mp4",
+     "label": "Um Caçula do Barulho (1949) · MP4 · 454 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1950-aviso-aos-navegantes",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Aviso aos Navegantes",
+   "year": 1950,
+   "director": "Watson Macedo",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Chanchada em navio com Oscarito e Grande Otelo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1950-aviso-aos-navegantes",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1950-aviso-aos-navegantes/1950%20-%20Aviso%20aos%20navegantes.mp4",
+     "label": "Aviso aos Navegantes (1950) · MP4 · 699 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:caicara-filme-1950",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Caiçara",
+   "year": 1950,
+   "director": "Adolfo Celi",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Primeiro filme da Vera Cruz, drama no litoral paulista. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/caicara-filme-1950",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/caicara-filme-1950/Cai%C3%A7ara%20%20%28Filme%2C%201950%29.ia.mp4",
+     "label": "Caiçara (1950) · MP4 · 879 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-comprador-de-fazendas-1951-low",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Comprador de Fazendas",
+   "year": 1951,
+   "director": "Alberto Pieralisi",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia da Vera Cruz com Procópio Ferreira. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-comprador-de-fazendas-1951-low",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-comprador-de-fazendas-1951-low/O%20COMPRADOR%20DE%20FAZENDAS%20_%201951%28LOW%29.mp4",
+     "label": "O Comprador de Fazendas (1951) · MP4 · 382 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:presenca-de-anita-ruggero-jacobbi-bra-1951",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Presença de Anita",
+   "year": 1951,
+   "director": "Ruggero Jacobbi",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama da Vera Cruz com Tônia Carrero. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/presenca-de-anita-ruggero-jacobbi-bra-1951",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/presenca-de-anita-ruggero-jacobbi-bra-1951/Presen%C3%A7a%20de%20Anita%20%28Ruggero%20Jacobbi%2C%20BRA%2C%201951%29.mp4",
+     "label": "Presença de Anita (1951) · MP4 · 540 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1951-suzana-e-o-presidente",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Suzana e o Presidente",
+   "year": 1951,
+   "director": "Ruggero Jacobbi",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia da Vera Cruz. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1951-suzana-e-o-presidente",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1951-suzana-e-o-presidente/1951%20-%20Suzana%20e%20o%20Presidente.mp4",
+     "label": "Suzana e o Presidente (1951) · MP4 · 228 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:terra-e-sempre-terra-1951",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Terra é Sempre Terra",
+   "year": 1951,
+   "director": "Tom Payne",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama rural da Vera Cruz. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/terra-e-sempre-terra-1951",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/terra-e-sempre-terra-1951/Terra%20%C3%A9%20sempre%20terra%20-%201951.ia.mp4",
+     "label": "Terra é Sempre Terra (1951) · MP4 · 782 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:angela-filme-1951",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Ângela",
+   "year": 1951,
+   "director": "Tom Payne e Abílio Pereira de Almeida",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama da Vera Cruz baseado em conto de Lygia Fagundes Telles. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/angela-filme-1951",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/angela-filme-1951/%C3%82ngela%20%28Filme%20%2C%201951%29.mp4",
+     "label": "Ângela (1951) · MP4 · 231 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1952-appassionata",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Appassionata",
+   "year": 1952,
+   "director": "Fernando de Barros",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama da Vera Cruz com Tônia Carrero. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1952-appassionata",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1952-appassionata/1952%20-%20Appassionata.mp4",
+     "label": "Appassionata (1952) · MP4 · 1748 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:barnabe-tu-es-meu-1952-burle-360-p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Barnabé, Tu És Meu",
+   "year": 1952,
+   "director": "José Carlos Burle",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Oscarito e Grande Otelo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/barnabe-tu-es-meu-1952-burle-360-p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/barnabe-tu-es-meu-1952-burle-360-p/Barnab%C3%A9%20Tu%20%C3%89s%20Meu%20%281952_%20Burle%29%28360P%29.ia.mp4",
+     "label": "Barnabé, Tu És Meu (1952) · MP4 · 268 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:carnaval-atlantida-1952",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Carnaval Atlântida",
+   "year": 1952,
+   "director": "José Carlos Burle",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Chanchada que parodia os épicos: Oscarito e Grande Otelo querem filmar Helena de Troia. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/carnaval-atlantida-1952",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/carnaval-atlantida-1952/Carnaval%20Atl%C3%A2ntida%20%281952%29.mp4",
+     "label": "Carnaval Atlântida (1952) · MP4 · 530 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:nadando-em-dinheiro-1952-ok.-ru-3",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Nadando em Dinheiro",
+   "year": 1952,
+   "director": "Abílio Pereira de Almeida",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Mazzaropi. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/nadando-em-dinheiro-1952-ok.-ru-3",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/nadando-em-dinheiro-1952-ok.-ru-3/%D0%92%D0%B8%D0%B4%D0%B5%D0%BE_NADANDO_EM_DINHEIRO___1952___OK.RU_3.mp4",
+     "label": "Nadando em Dinheiro (1952) · MP4 · 767 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:CantoDaSaudadeOHumbertoMauro1952",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Canto da Saudade",
+   "year": 1952,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama tardio de Humberto Mauro, de volta a Cataguases. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/CantoDaSaudadeOHumbertoMauro1952",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/CantoDaSaudadeOHumbertoMauro1952/Canto%20da%20saudade%2C%20O%20%28Humberto%20Mauro%2C%201952%29.mp4",
+     "label": "O Canto da Saudade (1952) · MP4 · 569 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:paixaoflix-series-mazzaropi-sai-da-frente-1952",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Sai da Frente",
+   "year": 1952,
+   "director": "Abílio Pereira de Almeida",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Estreia de Mazzaropi no cinema, pela Vera Cruz. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/paixaoflix-series-mazzaropi-sai-da-frente-1952",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/paixaoflix-series-mazzaropi-sai-da-frente-1952/Mazzaropi.Sai.da.Frente.1952.ia.mp4",
+     "label": "Sai da Frente (1952) · MP4 · 1371 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:simao.o.-caolho.-1952.-dvdrip.x-264",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Simão, o Caolho",
+   "year": 1952,
+   "director": "Alberto Cavalcanti",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia de Alberto Cavalcanti com Mesquitinha. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/simao.o.-caolho.-1952.-dvdrip.x-264",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/simao.o.-caolho.-1952.-dvdrip.x-264/Simao.o.Caolho.1952.DVDRip.x264.mp4",
+     "label": "Simão, o Caolho (1952) · MP4 · 542 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:tico-tico-no-fuba-1952-720-p-hd",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Tico-Tico no Fubá",
+   "year": 1952,
+   "director": "Adolfo Celi",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Cinebiografia do compositor Zequinha de Abreu, da Vera Cruz. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/tico-tico-no-fuba-1952-720-p-hd",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/tico-tico-no-fuba-1952-720-p-hd/Tico-Tico%20no%20Fub%C3%A1%20-%201952%20%281080p%29%28720P_HD%29.ia.mp4",
+     "label": "Tico-Tico no Fubá (1952) · MP4 · 1307 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:tres-vagabundos-1952.-360-p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Três Vagabundos",
+   "year": 1952,
+   "director": "José Carlos Burle",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia da Atlântida. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/tres-vagabundos-1952.-360-p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/tres-vagabundos-1952.-360-p/Tr%C3%AAs%20vagabundos%20_%20Com%20Ilka%20Soares_%20Grande%20Otelo_%20Oscarito%20e%20Cyl%20Farney%20%281952%29%20Dir.%20Jos%C3%A9%20Carlos%20Burle%28360P%29.ia.mp4",
+     "label": "Três Vagabundos (1952) · MP4 · 245 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:tudo-azul-1952",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Tudo Azul",
+   "year": 1952,
+   "director": "Moacyr Fenelon",
+   "genres": [
+    "Musical"
+   ],
+   "description": "Musical carnavalesco brasileiro. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/tudo-azul-1952",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/tudo-azul-1952/%D0%92%D0%B8%D0%B4%D0%B5%D0%BE_TUDO_AZUL___1952___OK.RU_3.mp4",
+     "label": "Tudo Azul (1952) · MP4 · 706 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1952-e-fogo-na-roupa",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "É Fogo na Roupa",
+   "year": 1952,
+   "director": "Watson Macedo",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Chanchada junina com Oscarito. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1952-e-fogo-na-roupa",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1952-e-fogo-na-roupa/1952%20-%20%C3%89%20fogo%20na%20roupa.mp4",
+     "label": "É Fogo na Roupa (1952) · MP4 · 473 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:013909-640x-480",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Agulha no Palheiro",
+   "year": 1953,
+   "director": "Alex Viany",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia de Alex Viany no Rio de Janeiro. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/013909-640x-480",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/013909-640x-480/013909_640x480.ia.mp4",
+     "label": "Agulha no Palheiro (1953) · MP4 · 600 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-cangaceiro-lima-barreto-1953",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Cangaceiro",
+   "year": 1953,
+   "director": "Lima Barreto",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Clássico da Vera Cruz premiado em Cannes: o cangaço no sertão. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-cangaceiro-lima-barreto-1953",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-cangaceiro-lima-barreto-1953/O%20CANGACEIRO%2C%20de%20Lima%20Barreto%20%281953%29.mp4",
+     "label": "O Cangaceiro (1953) · MP4 · 532 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:craqueojosecarlosburle1953",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Craque",
+   "year": 1953,
+   "director": "José Carlos Burle",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia futebolística com Oscarito. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/craqueojosecarlosburle1953",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/craqueojosecarlosburle1953/Craque%2C%20O%20%28Jos%C3%A9%20Carlos%20Burle%2C%201953%29.mp4",
+     "label": "O Craque (1953) · MP4 · 377 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-saci-1953",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Saci",
+   "year": 1953,
+   "director": "Rodolfo Nanni",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Adaptação de Monteiro Lobato, primeiro filme com o Saci. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-saci-1953",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-saci-1953/O%20Saci%20%281953%29.mp4",
+     "label": "O Saci (1953) · MP4 · 178 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:sinfonia-amazonica-1953",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Sinfonia Amazônica",
+   "year": 1953,
+   "director": "Anélio Latini Filho",
+   "genres": [
+    "Experimental"
+   ],
+   "description": "Primeiro longa de animação brasileiro, feito artesanalmente. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/sinfonia-amazonica-1953",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/sinfonia-amazonica-1953/Sinfonia%20Amaz%C3%B4nica%20%281953%29.ia.mp4",
+     "label": "Sinfonia Amazônica (1953) · MP4 · 365 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:sinha-moca-filme-1953",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Sinhá Moça",
+   "year": 1953,
+   "director": "Tom Payne",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama abolicionista da Vera Cruz com Eliane Lage e Anselmo Duarte. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/sinha-moca-filme-1953",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/sinha-moca-filme-1953/Sinh%C3%A1%20Mo%C3%A7a%20%28Filme%2C%201953%29.ia.mp4",
+     "label": "Sinhá Moça (1953) · MP4 · 1004 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:a.-sogra",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "A Sogra",
+   "year": 1954,
+   "director": "Armando Couto",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Dercy Gonçalves. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/a.-sogra",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/a.-sogra/A.Sogra.mp4",
+     "label": "A Sogra (1954) · MP4 · 431 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:filme-antigo-carnaval-em-la-maior-filme-antigo-1954-restaurado-720-p-hd",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Carnaval em Lá Maior",
+   "year": 1954,
+   "director": "Adhemar Gonzaga",
+   "genres": [
+    "Musical"
+   ],
+   "description": "Musical carnavalesco. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/filme-antigo-carnaval-em-la-maior-filme-antigo-1954-restaurado-720-p-hd",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/filme-antigo-carnaval-em-la-maior-filme-antigo-1954-restaurado-720-p-hd/Filme%20Antigo%20-%20Carnaval%20em%20L%C3%A1%20Maior%20-%20Filme%20Antigo%20-%201954%20-%20RESTAURADO%28720P_HD%29.ia.mp4",
+     "label": "Carnaval em Lá Maior (1954) · MP4 · 615 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:floradas.na.-serra",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Floradas na Serra",
+   "year": 1954,
+   "director": "Luciano Salce",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama da Vera Cruz em Campos do Jordão. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/floradas.na.-serra",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/floradas.na.-serra/Floradas.na.Serra.mp4",
+     "label": "Floradas na Serra (1954) · MP4 · 557 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:Mataroucorrer.1954.720p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Matar ou Correr",
+   "year": 1954,
+   "director": "Carlos Manga",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Paródia de faroeste com Oscarito e Grande Otelo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/Mataroucorrer.1954.720p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/Mataroucorrer.1954.720p/Matar%20ou%20Correr%20_%20Com%20Grande%20Otelo%20e%20Oscarito%20%28Carlos%20Manga_%201954%29%20_%20melhor%20defini%C3%A7%C3%A3o%20%C3%A1udio%20e%20imagem%28720P_HD%29.ia.mp4",
+     "label": "Matar ou Correr (1954) · MP4 · 907 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:filme-o-petroleo-e-nosso-1954-completo-480-p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "O Petróleo é Nosso",
+   "year": 1954,
+   "director": "Watson Macedo",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Chanchada com Oscarito sobre a campanha do petróleo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/filme-o-petroleo-e-nosso-1954-completo-480-p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/filme-o-petroleo-e-nosso-1954-completo-480-p/Filme%20O%20Petr%C3%B3leo%20%C3%A9%20Nosso_%201954%20%28completo%29%28480P%29.ia.mp4",
+     "label": "O Petróleo é Nosso (1954) · MP4 · 656 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:filme-rua-sem-sol-1954-de-alex-viany-480-p",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Rua sem Sol",
+   "year": 1954,
+   "director": "Alex Viany",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Drama policial de Alex Viany. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/filme-rua-sem-sol-1954-de-alex-viany-480-p",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/filme-rua-sem-sol-1954-de-alex-viany-480-p/Filme%20-%20_Rua%20Sem%20Sol_%20%281954%29%20de%20Alex%20Viany%28480P%29.ia.mp4",
+     "label": "Rua sem Sol (1954) · MP4 · 405 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:e-proibido-beijar-1954-ugo-lombardi-720-p-hd",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "É Proibido Beijar",
+   "year": 1954,
+   "director": "Ugo Lombardi",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Tônia Carrero e Ziembinski. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/e-proibido-beijar-1954-ugo-lombardi-720-p-hd",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/e-proibido-beijar-1954-ugo-lombardi-720-p-hd/%C3%89%20Proibido%20Beijar%20%281954_%20Ugo%20Lombardi%29%28720P_HD%29.ia.mp4",
+     "label": "É Proibido Beijar (1954) · MP4 · 1085 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:angu_de_caroco_1955",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Angu de Caroço",
+   "year": 1955,
+   "director": "Eurides Ramos",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Comédia com Ankito. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/angu_de_caroco_1955",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/angu_de_caroco_1955/angu_de_caroco_1955.mp4",
+     "label": "Angu de Caroço (1955) · MP4 · 412 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:rio-40-graus-hd-720p-filme-completo-720-p-hd",
+   "type": "movie",
+   "catalog": "brazuca-classicos",
+   "name": "Rio, 40 Graus",
+   "year": 1955,
+   "director": "Nelson Pereira dos Santos",
+   "genres": [
+    "Drama"
+   ],
+   "description": "Marco do cinema brasileiro moderno: um domingo no Rio pelos olhos de meninos vendedores de amendoim. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/rio-40-graus-hd-720p-filme-completo-720-p-hd",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/rio-40-graus-hd-720p-filme-completo-720-p-hd/Rio%2040%20Graus%20%28HD%20720p_%20Filme%20completo%29%28720P_HD%29.ia.mp4",
+     "label": "Rio, 40 Graus (1955) · MP4 · 933 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:sao-paulo-a-sinfonia-eng-vtt-subs-1929",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "São Paulo, a Sinfonia da Metrópole",
+   "year": 1929,
+   "director": "Adalberto Kemeny e Rodolfo Rex Lustig",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Documentário mudo que retrata um dia na São Paulo de 1929. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/sao-paulo-a-sinfonia-eng-vtt-subs-1929",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/sao-paulo-a-sinfonia-eng-vtt-subs-1929/S%C3%A3o%20Paulo%2C%20A%20Sinfonia%20da%20Metr%C3%B3pole%20%281929%29.webm%20-%20Wikimedia%20Commons.mp4",
+     "label": "São Paulo, a Sinfonia da Metrópole (1929) · MP4 · 478 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:1936-lampiao-o-rei-do-cangaco",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Lampião, o Rei do Cangaço",
+   "year": 1936,
+   "director": "Benjamin Abrahão",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Raras imagens de Lampião e seu bando, filmadas por Benjamin Abrahão. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/1936-lampiao-o-rei-do-cangaco",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/1936-lampiao-o-rei-do-cangaco/1936%20-%20Lampi%C3%A3o%20O%20Rei%20do%20Canga%C3%A7o.mp4",
+     "label": "Lampião, o Rei do Cangaço (1936) · MP4 · 54 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-ceu-do-brasil-ince-1936",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "O Céu do Brasil",
+   "year": 1936,
+   "director": "Humberto Mauro (INCE)",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo do Instituto Nacional de Cinema Educativo. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-ceu-do-brasil-ince-1936",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-ceu-do-brasil-ince-1936/M%C3%B3dulo%2024%20-%20O%20C%C3%A9u%20do%20Brasil%20%28INCE%2C%201936%29.ia.mp4",
+     "label": "O Céu do Brasil (1936) · MP4 · 160 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:modulo-19-lagoa-santa-1937-ince",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Lagoa Santa",
+   "year": 1937,
+   "director": "Humberto Mauro (INCE)",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/modulo-19-lagoa-santa-1937-ince",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/modulo-19-lagoa-santa-1937-ince/M%C3%B3dulo%2019%20-%20Lagoa%20Santa%20%281937%2C%20INCE%29.ia.mp4",
+     "label": "Lagoa Santa (1937) · MP4 · 321 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:modulo-19-orchidas-1937-ince",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Orquídeas",
+   "year": 1937,
+   "director": "Humberto Mauro (INCE)",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/modulo-19-orchidas-1937-ince",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/modulo-19-orchidas-1937-ince/M%C3%B3dulo%2019%20-%20Orchidas%20%281937%2C%20INCE%29.ia.mp4",
+     "label": "Orquídeas (1937) · MP4 · 69 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:victoria-regia-ince-1937-2",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Vitória-Régia",
+   "year": 1937,
+   "director": "Humberto Mauro (INCE)",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo do INCE sobre a planta amazônica. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/victoria-regia-ince-1937-2",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/victoria-regia-ince-1937-2/M%C3%B3dulo%2017%20-%20Victoria%20Regia%20%28INCE%29%201937%20%282%29.ia.mp4",
+     "label": "Vitória-Régia (1937) · MP4 · 150 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:modulo-19-aranhas-1938-ince-mudo",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Aranhas",
+   "year": 1938,
+   "director": "INCE",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo mudo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/modulo-19-aranhas-1938-ince-mudo",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/modulo-19-aranhas-1938-ince-mudo/M%C3%B3dulo%2019%20-%20Aranhas%20%281938%2C%20INCE%2C%20mudo%29.ia.mp4",
+     "label": "Aranhas (1938) · MP4 · 87 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:coracao-fisico-de-ostwald-mudo-ince-1942",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Coração Físico de Ostwald",
+   "year": 1942,
+   "director": "INCE",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta científico mudo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/coracao-fisico-de-ostwald-mudo-ince-1942",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/coracao-fisico-de-ostwald-mudo-ince-1942/M%C3%B3dulo%2018%20-%20Cora%C3%A7%C3%A3o%20F%C3%ADsico%20de%20Ostwald%20%28mudo%2C%20INCE%2C%201942%29.ia.mp4",
+     "label": "Coração Físico de Ostwald (1942) · MP4 · 107 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:miocardio-em-cultura-mudo-ince-1942",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Miocárdio em Cultura",
+   "year": 1942,
+   "director": "INCE",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta científico mudo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/miocardio-em-cultura-mudo-ince-1942",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/miocardio-em-cultura-mudo-ince-1942/M%C3%B3dulo%2018%20-%20Miocardio%20em%20cultura%20%28Mudo%2C%20INCE%2C%201942%29.ia.mp4",
+     "label": "Miocárdio em Cultura (1942) · MP4 · 233 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:DespertarDaRedentoraOHumbertoMauro1942",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "O Despertar da Redentora",
+   "year": 1942,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Documentário do INCE sobre o Cristo Redentor e o Rio de Janeiro. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/DespertarDaRedentoraOHumbertoMauro1942",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/DespertarDaRedentoraOHumbertoMauro1942/Despertar%20da%20Redentora%2C%20O%20%28Humberto%20Mauro%2C%201942%29.mp4",
+     "label": "O Despertar da Redentora (1942) · MP4 · 101 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:modulo-19-flores-do-campo-1943-ince",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Flores do Campo",
+   "year": 1943,
+   "director": "Humberto Mauro (INCE)",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/modulo-19-flores-do-campo-1943-ince",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/modulo-19-flores-do-campo-1943-ince/M%C3%B3dulo%2019%20-%20Flores%20do%20Campo%20%281943%2C%20INCE%29.ia.mp4",
+     "label": "Flores do Campo (1943) · MP4 · 399 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-segredo-das-asas-1944",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "O Segredo das Asas",
+   "year": 1944,
+   "director": "INCE",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Documentário educativo brasileiro dos anos 1940. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-segredo-das-asas-1944",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-segredo-das-asas-1944/M%C3%B3dulo%2012%20-%20Filme%20%27O%20Segredo%20das%20Asas%27%20%281944%29.ia.mp4",
+     "label": "O Segredo das Asas (1944) · MP4 · 1224 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:o-ensino-industrial-no-brasil-ince-1945",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "O Ensino Industrial no Brasil",
+   "year": 1945,
+   "director": "INCE",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Documentário do INCE sobre ensino industrial. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/o-ensino-industrial-no-brasil-ince-1945",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/o-ensino-industrial-no-brasil-ince-1945/M%C3%B3dulo%2019%20-%20O%20ensino%20industrial%20no%20Brasil%20%28INCE%2C%201945%29.ia.mp4",
+     "label": "O Ensino Industrial no Brasil (1945) · MP4 · 283 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:FILMEPUBRECIFE-1945",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Propagandas de Recife",
+   "year": 1945,
+   "director": "",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Filmes publicitários recifenses dos anos 1940. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/FILMEPUBRECIFE-1945",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/FILMEPUBRECIFE-1945/036969_640x480.ia.mp4",
+     "label": "Propagandas de Recife (1945) · MP4 · 5 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:modulo-19-gramineas-e-flores-silvestres-1947-ince",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Gramíneas e Flores Silvestres",
+   "year": 1947,
+   "director": "Humberto Mauro (INCE)",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curta educativo do INCE. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/modulo-19-gramineas-e-flores-silvestres-1947-ince",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/modulo-19-gramineas-e-flores-silvestres-1947-ince/M%C3%B3dulo%2019%20-%20Gram%C3%ADneas%20e%20Flores%20Silvestres%20%281947%2C%20INCE%29.ia.mp4",
+     "label": "Gramíneas e Flores Silvestres (1947) · MP4 · 257 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:FILMEDETEFON-036753",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Baile de Insetos (Detefon)",
+   "year": 1949,
+   "director": "",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Propaganda animada brasileira de 1949. Domínio público no Brasil (divulgado até 1955) · Internet Archive.",
+   "poster": "https://archive.org/services/img/FILMEDETEFON-036753",
+   "source": "Internet Archive · domínio público",
+   "streams": [
+    {
+     "url": "https://archive.org/download/FILMEDETEFON-036753/036753_640x480.ia.mp4",
+     "label": "Baile de Insetos (Detefon) (1949) · MP4 · 15 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:big-buck-bunny-640x360_202403",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Big Buck Bunny",
+   "year": 2008,
+   "director": "Sacha Goedegebure",
+   "genres": [
+    "Comédia"
+   ],
+   "description": "Animação aberta da Blender Foundation, licença Creative Commons. Licença aberta (Creative Commons).",
+   "poster": "https://archive.org/services/img/big-buck-bunny-640x360_202403",
+   "source": "Internet Archive · licença aberta",
+   "streams": [
+    {
+     "url": "https://archive.org/download/big-buck-bunny-640x360_202403/BigBuckBunny%20640x360.ia.mp4",
+     "label": "Big Buck Bunny (2008) · MP4 · 39 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:tears-of-steel_202504",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "Tears of Steel",
+   "year": 2012,
+   "director": "Ian Hubert",
+   "genres": [
+    "Experimental"
+   ],
+   "description": "Curta de ficção científica da Blender Foundation, licença Creative Commons, em exibição livre na Libreflix. Licença aberta (Creative Commons).",
+   "poster": "https://archive.org/services/img/tears-of-steel_202504",
+   "source": "Internet Archive · licença aberta",
+   "streams": [
+    {
+     "url": "https://archive.org/download/tears-of-steel_202504/Tears%20of%20Steel.mp4",
+     "label": "Tears of Steel (2012) · MP4 · 50 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:theinternetsownboythestoryofaaronswartzhdbpofullmixunisomtrianonsjulianokimura-dublado-pt-br",
+   "type": "movie",
+   "catalog": "brazuca-documentarios",
+   "name": "O Menino da Internet: A História de Aaron Swartz",
+   "year": 2014,
+   "director": "Brian Knappenberger",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Documentário dublado em pt-BR sobre Aaron Swartz. Licença Creative Commons BY-NC-SA, em exibição livre na Libreflix. Licença aberta (Creative Commons).",
+   "poster": "https://archive.org/services/img/theinternetsownboythestoryofaaronswartzhdbpofullmixunisomtrianonsjulianokimura-dublado-pt-br",
+   "source": "Internet Archive · licença aberta",
+   "streams": [
+    {
+     "url": "https://archive.org/download/theinternetsownboythestoryofaaronswartzhdbpofullmixunisomtrianonsjulianokimura-dublado-pt-br/Palestra%20-%20Aaron%20Swartz%20-%20O%20menino%20da%20Internet.mp4",
+     "label": "O Menino da Internet: A História de Aaron Swartz (2014) · MP4 · 52 MB"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:serie-brasil-antigo",
+   "type": "series",
+   "catalog": "brazuca-series",
+   "name": "Brasil Antigo em Curtas",
+   "year": 1929,
+   "director": "Vários",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Curtas, cinejornais e propagandas do Brasil de antigamente, em domínio público.",
+   "poster": "https://archive.org/services/img/sao-paulo-a-sinfonia-eng-vtt-subs-1929",
+   "source": "Internet Archive · domínio público",
+   "episodes": [
+    {
+     "title": "São Paulo, a Sinfonia da Metrópole (1929)",
+     "url": "https://archive.org/download/sao-paulo-a-sinfonia-eng-vtt-subs-1929/S%C3%A3o%20Paulo%2C%20A%20Sinfonia%20da%20Metr%C3%B3pole%20%281929%29.webm%20-%20Wikimedia%20Commons.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1929-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Lampião, o Rei do Cangaço (1936)",
+     "url": "https://archive.org/download/1936-lampiao-o-rei-do-cangaco/1936%20-%20Lampi%C3%A3o%20O%20Rei%20do%20Canga%C3%A7o.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1936-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Propagandas de Recife (1945)",
+     "url": "https://archive.org/download/FILMEPUBRECIFE-1945/036969_640x480.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1945-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Baile de Insetos (Detefon) (1949)",
+     "url": "https://archive.org/download/FILMEDETEFON-036753/036753_640x480.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1949-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "O Despertar da Redentora (1942)",
+     "url": "https://archive.org/download/DespertarDaRedentoraOHumbertoMauro1942/Despertar%20da%20Redentora%2C%20O%20%28Humberto%20Mauro%2C%201942%29.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1942-01-01T00:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": "brazuca:serie-ince",
+   "type": "series",
+   "catalog": "brazuca-series",
+   "name": "Curtas do INCE — Humberto Mauro",
+   "year": 1936,
+   "director": "Humberto Mauro",
+   "genres": [
+    "Documentário"
+   ],
+   "description": "Série de curtas educativos do Instituto Nacional de Cinema Educativo, muitos dirigidos por Humberto Mauro. Domínio público.",
+   "poster": "https://archive.org/services/img/o-ceu-do-brasil-ince-1936",
+   "source": "Internet Archive · domínio público",
+   "episodes": [
+    {
+     "title": "O Céu do Brasil (1936)",
+     "url": "https://archive.org/download/o-ceu-do-brasil-ince-1936/M%C3%B3dulo%2024%20-%20O%20C%C3%A9u%20do%20Brasil%20%28INCE%2C%201936%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1936-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Vitória-Régia (1937)",
+     "url": "https://archive.org/download/victoria-regia-ince-1937-2/M%C3%B3dulo%2017%20-%20Victoria%20Regia%20%28INCE%29%201937%20%282%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1937-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Lagoa Santa (1937)",
+     "url": "https://archive.org/download/modulo-19-lagoa-santa-1937-ince/M%C3%B3dulo%2019%20-%20Lagoa%20Santa%20%281937%2C%20INCE%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1937-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Orquídeas (1937)",
+     "url": "https://archive.org/download/modulo-19-orchidas-1937-ince/M%C3%B3dulo%2019%20-%20Orchidas%20%281937%2C%20INCE%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1937-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Aranhas (1938)",
+     "url": "https://archive.org/download/modulo-19-aranhas-1938-ince-mudo/M%C3%B3dulo%2019%20-%20Aranhas%20%281938%2C%20INCE%2C%20mudo%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1938-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Coração Físico de Ostwald (1942)",
+     "url": "https://archive.org/download/coracao-fisico-de-ostwald-mudo-ince-1942/M%C3%B3dulo%2018%20-%20Cora%C3%A7%C3%A3o%20F%C3%ADsico%20de%20Ostwald%20%28mudo%2C%20INCE%2C%201942%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1942-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Miocárdio em Cultura (1942)",
+     "url": "https://archive.org/download/miocardio-em-cultura-mudo-ince-1942/M%C3%B3dulo%2018%20-%20Miocardio%20em%20cultura%20%28Mudo%2C%20INCE%2C%201942%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1942-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Flores do Campo (1943)",
+     "url": "https://archive.org/download/modulo-19-flores-do-campo-1943-ince/M%C3%B3dulo%2019%20-%20Flores%20do%20Campo%20%281943%2C%20INCE%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1943-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "O Segredo das Asas (1944)",
+     "url": "https://archive.org/download/o-segredo-das-asas-1944/M%C3%B3dulo%2012%20-%20Filme%20%27O%20Segredo%20das%20Asas%27%20%281944%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1944-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "O Ensino Industrial no Brasil (1945)",
+     "url": "https://archive.org/download/o-ensino-industrial-no-brasil-ince-1945/M%C3%B3dulo%2019%20-%20O%20ensino%20industrial%20no%20Brasil%20%28INCE%2C%201945%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1945-01-01T00:00:00.000Z"
+    },
+    {
+     "title": "Gramíneas e Flores Silvestres (1947)",
+     "url": "https://archive.org/download/modulo-19-gramineas-e-flores-silvestres-1947-ince/M%C3%B3dulo%2019%20-%20Gram%C3%ADneas%20e%20Flores%20Silvestres%20%281947%2C%20INCE%29.ia.mp4",
+     "source": "Internet Archive · domínio público",
+     "released": "1947-01-01T00:00:00.000Z"
+    }
+   ]
+  }
+ ]
+}
